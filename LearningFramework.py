@@ -14,6 +14,8 @@ from RockPaperScissors.RockPaperScissors import rock_paper_scissors
 from PasswordGenerator.PasswordGenerator import password_generator
 # Import procedury hangman z folderu(modulu) Hangman
 from Hangman.hangman import hangman
+# Import procedury caesar_shift_cipher z folderu (modulu) CaesarShiftCipher
+from CaesarShiftCipher.CaesarShiftCipher import caesar_shift_cipher
 
 
 def menu():
@@ -29,6 +31,7 @@ def menu():
         print('4  - rock paper scissors')
         print('5  - password generator')
         print('6  - hangman')
+        print('7  - caesar shift cipher')
         #
         # tu dodam opje do wlaczania innych programow
         #
@@ -59,6 +62,8 @@ while option != 99:
             password_generator()
         case 6:
             hangman()
+        case 7:
+            caesar_shift_cipher()
         #
         # tu dodam inne programy zawarte w procedurach
         #

@@ -3,6 +3,19 @@
 import os
 
 def secret_auction():
+    hammer = r'''
+                             \---------/
+                              )_______(
+                              |"""""""|_.-._,.---------.,_.-._
+                              |       | | |               | | ''-.
+                              |       |_| |_             _| |_..-'
+                              |_______| '-' `'---------'` '-'
+                              )"""""""(
+                             /_________\
+                            /`'-------'`\
+                           .-------------.
+                          /_______________\
+    '''
 
     def clear_line():
         """Clear current line, move coursor line up, clear to the end of line, do not go to next line"""
@@ -27,6 +40,7 @@ def secret_auction():
         os.system('clear')
         user_bids_d = {}
         print('Program collects input of bids from users and then shows the highest bidder and bid.')
+        print(hammer)
         more_users = 'y'
 
         while more_users == 'y' or more_users == 'Y':
@@ -50,11 +64,5 @@ def secret_auction():
 
         #print(user_bids_d)
         again = input('Run program again? [Y/n]:') or 'y'
-
-
-
-
-
-
 
 secret_auction()

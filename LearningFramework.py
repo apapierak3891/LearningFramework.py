@@ -18,6 +18,8 @@ from Hangman.hangman import hangman
 from CaesarShiftCipher.CaesarShiftCipher import caesar_shift_cipher
 # Import procedury secret_auction z folderu (modulu) SecretAuction
 from SecretAuction.SecretAuctioin import secret_auction
+# Import of procedure calculator from directory(module) Calculator
+from Calculator.Calculator import calculator
 
 
 def menu():
@@ -35,6 +37,7 @@ def menu():
         print('6  - hangman')
         print('7  - caesar shift cipher')
         print('8  - secret auction')
+        print('9  - calculator')
         #
         # tu dodam opje do wlaczania innych programow
         #
@@ -69,6 +72,8 @@ while option != 99:
             caesar_shift_cipher()
         case 8:
             secret_auction()
+        case 9:
+            calculator()
         #
         # tu dodam inne programy zawarte w procedurach
         #

@@ -65,4 +65,4 @@ def secret_auction():
         #print(user_bids_d)
         again = input('Run program again? [Y/n]:') or 'y'
 
-secret_auction()
+#secret_auction()

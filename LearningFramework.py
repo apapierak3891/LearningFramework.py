@@ -21,6 +21,7 @@ from SecretAuction.SecretAuctioin import secret_auction
 # Import of procedure calculator from directory(module) Calculator
 from Calculator.Calculator import calculator
 from BlackJack.BlackJack import black_jack
+from NumberGuess.NumberGuess import number_guess
 
 
 def menu():
@@ -40,6 +41,7 @@ def menu():
         print('8  - secret auction')
         print('9  - calculator')
         print('10 - black jack')
+        print('11 - number guess')
         #
         # tu dodam opje do wlaczania innych programow
         #
@@ -78,6 +80,8 @@ while option != 99:
             calculator()
         case 10:
             black_jack()
+        case 11:
+            number_guess()
         #
         # tu dodam inne programy zawarte w procedurach
         #

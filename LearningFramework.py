@@ -20,6 +20,7 @@ from CaesarShiftCipher.CaesarShiftCipher import caesar_shift_cipher
 from SecretAuction.SecretAuctioin import secret_auction
 # Import of procedure calculator from directory(module) Calculator
 from Calculator.Calculator import calculator
+from BlackJack.BlackJack import black_jack
 
 
 def menu():
@@ -38,6 +39,7 @@ def menu():
         print('7  - caesar shift cipher')
         print('8  - secret auction')
         print('9  - calculator')
+        print('10 - black jack')
         #
         # tu dodam opje do wlaczania innych programow
         #
@@ -74,6 +76,8 @@ while option != 99:
             secret_auction()
         case 9:
             calculator()
+        case 10:
+            black_jack()
         #
         # tu dodam inne programy zawarte w procedurach
         #

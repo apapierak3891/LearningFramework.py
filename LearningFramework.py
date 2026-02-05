@@ -22,6 +22,7 @@ from SecretAuction.SecretAuctioin import secret_auction
 from Calculator.Calculator import calculator
 from BlackJack.BlackJack import black_jack
 from NumberGuess.NumberGuess import number_guess
+from HigherLower.HigherLower import higher_lower
 
 
 def menu():
@@ -42,6 +43,7 @@ def menu():
         print('9  - calculator')
         print('10 - black jack')
         print('11 - number guess')
+        print('12 - higher lower')
         #
         # tu dodam opje do wlaczania innych programow
         #
@@ -82,6 +84,8 @@ while option != 99:
             black_jack()
         case 11:
             number_guess()
+        case 12:
+            higher_lower()
         #
         # tu dodam inne programy zawarte w procedurach
         #

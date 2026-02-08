@@ -23,6 +23,7 @@ from Calculator.Calculator import calculator
 from BlackJack.BlackJack import black_jack
 from NumberGuess.NumberGuess import number_guess
 from HigherLower.HigherLower import higher_lower
+from CoffeeMachine.CoffeeMachine import coffee_machine
 
 
 def menu():
@@ -44,6 +45,7 @@ def menu():
         print('10 - black jack')
         print('11 - number guess')
         print('12 - higher lower')
+        print('13 - coffee machine')
         #
         # tu dodam opje do wlaczania innych programow
         #
@@ -86,6 +88,8 @@ while option != 99:
             number_guess()
         case 12:
             higher_lower()
+        case 13:
+            coffee_machine()
         #
         # tu dodam inne programy zawarte w procedurach
         #

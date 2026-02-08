@@ -1,5 +1,3 @@
-
-
 import os
 import time
 from datetime import datetime
@@ -369,7 +367,5 @@ def coffee_machine():
                 print("\033[F\033[K", end='') #wiersz do gory i wyczysc znaki do konca
                 print("\033[F\033[K", end='') #wiersz do gory i wyczysc znaki do konca
 
-        #print(resources)
-        #print(coins)
 
-coffee_machine()
+#coffee_machine()
